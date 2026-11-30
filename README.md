@@ -2,6 +2,10 @@
 
 这里只放 Translocal 浏览器插件的本地连接安装程序，不包含源代码。
 
+## 购买与支持
+
+Translocal 在爱发电上架：[ifdian.net/a/plustar](https://ifdian.net/a/plustar)。插件可以免费试用 7 天，之后在爱发电购买激活码（¥9.9，一次购买）。
+
 ## 安装
 
 1. 下载最新版的 `Translocal-Installer.pkg`。
